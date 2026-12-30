@@ -44,6 +44,11 @@ jobs:
         run: npx quartz plugin install
       - name: Build Quartz
         run: npx quartz build
+      - name: Move railmap to the top level
+        run: |
+          if [ -f public/static/railmap.html ]; then
+            mv public/static/railmap.html public/railmap.html
+          fi
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
