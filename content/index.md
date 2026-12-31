@@ -17,4 +17,9 @@ Prior to that, I studied Mechatronics at [DHBW Stuttgart](https://www.dhbw-stutt
 
 ---
 
-**Social Media:** [GitHub](https://github.com/chrisnarr), [LinkedIn](https://www.linkedin.com/in/christopher-narr/), [Google Scholar](https://scholar.google.com/citations?user=aOMgEOUAAAAJ)
+<div class="social-icons">
+  <a href="https://github.com/chrisnarr" class="social-github" title="GitHub" aria-label="GitHub" data-router-ignore></a>
+  <a href="https://www.linkedin.com/in/christopher-narr/" class="social-linkedin" title="LinkedIn" aria-label="LinkedIn" data-router-ignore></a>
+  <a href="https://scholar.google.com/citations?user=aOMgEOUAAAAJ" class="social-scholar" title="Google Scholar" aria-label="Google Scholar" data-router-ignore></a>
+  <a href="https://cnarr.de/railmap" class="social-train" title="Trains" aria-label="Trains" data-router-ignore></a>
+</div>
